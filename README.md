@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:0E1729,100:2468BA&height=132&section=header&text=Hi%2C%20I%27m%20%E5%8D%97%E5%BF%83Lysandra&fontSize=30&fontColor=F3F4F6&fontAlignY=43&desc=macOS%20%C2%B7%20SwiftUI%20%C2%B7%20AI%20Workflow%20Tools&descSize=14&descAlignY=67&descColor=CBD5E1&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:1D4F91,100:3B82D6&height=132&section=header&text=Hi%2C%20I%27m%20%E5%8D%97%E5%BF%83Lysandra&fontSize=30&fontColor=FFFFFF&fontAlignY=43&desc=macOS%20%C2%B7%20SwiftUI%20%C2%B7%20AI%20Workflow%20Tools&descSize=14&descAlignY=67&descColor=E2E8F0&animation=fadeIn" />
-    <img alt="Hi, I'm 南心Lysandra" src="https://capsule-render.vercel.app/api?type=soft&color=0:1D4F91,100:3B82D6&height=132&section=header&text=Hi%2C%20I%27m%20%E5%8D%97%E5%BF%83Lysandra&fontSize=30&fontColor=FFFFFF&fontAlignY=43&desc=macOS%20%C2%B7%20SwiftUI%20%C2%B7%20AI%20Workflow%20Tools&descSize=14&descAlignY=67&descColor=E2E8F0&animation=fadeIn" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img alt="Hi, I'm 南心Lysandra" src="assets/banner-light.svg" width="100%" />
   </picture>
 </p>
 
