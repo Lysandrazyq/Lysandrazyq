@@ -30,7 +30,7 @@
   </picture>
 </p>
 
-## ⚡ AI Token 消耗（Tokenfield 本地生成）
+## ⚡ AI Token 消耗
 
 <p align="center">
   <picture>
