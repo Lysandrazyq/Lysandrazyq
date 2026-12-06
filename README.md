@@ -50,10 +50,6 @@
       <h3><a href="https://github.com/Lysandrazyq/tokenfield">Tokenfield（额度终端）</a></h3>
       <p>面向 macOS（Apple 芯片）的开源 AI 编程助手小工具：顶部菜单栏看 Claude Code / Codex / Gemini CLI / Cursor / Antigravity 实时进度与 5h / 7d 剩余额度，顺手汇总多币种订阅账单，还能纯本地生成明暗 SVG 卡片推到 GitHub 主页。<b>只读本地、零对话上传。</b></p>
       <p>
-        <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><img src="https://img.shields.io/github/downloads/Lysandrazyq/tokenfield/total?style=flat-square&label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=2468BA" alt="Downloads" /></a>
-        <img src="https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-1E293B?style=flat-square&logo=apple&logoColor=white" alt="macOS 14+" />
-      </p>
-      <p>
         👉 <a href="https://lysandrazyq.github.io/tokenfield/"><b>项目官网</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield"><b>GitHub 源码</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>下载最新 DMG</b></a>
