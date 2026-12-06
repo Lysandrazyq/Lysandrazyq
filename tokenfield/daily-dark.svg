@@ -14,7 +14,7 @@
 
     <line x1="202" y1="76" x2="202" y2="120" stroke="#262B36" stroke-width="1"/>
     <text x="218" y="83" fill="#94A3B8" font-size="11" font-weight="500">近 7 日均值</text>
-    <text x="218" y="106" fill="#5B9BF0" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">36,864,051</text>
+    <text x="218" y="106" fill="#5B9BF0" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">36,864,434</text>
     <text x="218" y="122" fill="#94A3B8" font-size="10">tokens / 天</text>
 
     <line x1="358" y1="76" x2="358" y2="120" stroke="#262B36" stroke-width="1"/>
@@ -29,7 +29,7 @@
       <rect data-day="2026-12-03" x="233.00" y="183.00" width="34.00" height="34.00" rx="5.0" fill="#5B9BF0"><title>2026-12-03: 82,287,670 tokens</title></rect>
       <rect data-day="2026-12-04" x="273.00" y="183.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-12-04: 2,390,910 tokens</title></rect>
       <rect data-day="2026-12-05" x="313.00" y="183.00" width="34.00" height="34.00" rx="5.0" fill="#5B9BF0"><title>2026-12-05: 82,496,113 tokens</title></rect>
-      <rect data-day="2026-12-06" x="353.00" y="183.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-12-06: 8,619,316 tokens</title></rect>
+      <rect data-day="2026-12-06" x="353.00" y="183.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-12-06: 8,622,000 tokens</title></rect>
 
     <text x="24" y="274" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-11-30</text>
     <text x="250" y="274" text-anchor="middle" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-12-03</text>
