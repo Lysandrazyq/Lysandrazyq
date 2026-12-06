@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="你好，我是南心Lysandra">
+  <title>你好，我是南心Lysandra</title>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E56A0"/>
+      <stop offset="55%" stop-color="#2468BA"/>
+      <stop offset="100%" stop-color="#4A90E2"/>
+    </linearGradient>
+    <radialGradient id="glowLight" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="900" height="148" rx="16" fill="url(#bgLight)"/>
+  <rect x="0" y="0" width="900" height="148" rx="16" fill="url(#glowLight)"/>
+  <circle cx="805" cy="24" r="96" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="96" cy="138" r="84" fill="#FFFFFF" fill-opacity="0.05"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="68" fill="#FFFFFF" font-size="30" font-weight="700" letter-spacing="0.6">你好，我是南心Lysandra</text>
+    <text x="450" y="102" fill="#E6F0FC" font-size="14" font-weight="500" letter-spacing="1.2">macOS 原生开发 · SwiftUI · AI 效率工具</text>
+  </g>
+</svg>

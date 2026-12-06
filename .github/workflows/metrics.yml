@@ -12,28 +12,17 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate GitHub Metrics SVG
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/github-metrics.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: ${{ github.repository_owner }}
-          template: classic
-          base: header, activity, community, repositories
-          base_indepth: no
-          config_timezone: Asia/Shanghai
-          config_twemoji: yes
-          config_display: columns
-          config_padding: 0, 8% + 12px
-          plugin_languages: yes
-          plugin_languages_limit: 6
-          plugin_languages_sections: most-used
-          plugin_languages_colors: github
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_habits_trim: yes
-          committer_branch: main
-          committer_message: "chore: update github metrics svg"
+      - uses: actions/checkout@v5
+      - name: Generate Bilingual Light/Dark Metrics SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_metrics.py
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add metrics/
+          if git commit -m "chore: update bilingual github metrics svgs"; then
+            git push
+          fi

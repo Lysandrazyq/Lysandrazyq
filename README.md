@@ -1,14 +1,18 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img alt="Hi, I'm 南心Lysandra" src="assets/banner-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-zh-light.svg" />
+    <img alt="你好，我是南心Lysandra" src="assets/banner-zh-light.svg" width="100%" />
   </picture>
+</p>
+
+<p align="center">
+  <b>简体中文</b> · <a href="README.en.md">English</a>
 </p>
 
 ## 👋 关于我
 
-喜欢折腾 Apple 生态和各种 AI 编程工具，自己造轮子解决问题。
+喜欢折腾 Apple 生态和各种 AI 编程工具，遇到顺手的小痛点，就自己写个轻量、纯本地的 macOS 原生小工具来解决。
 
 - 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Lysandrazyq/tokenfield) —— 缩在 Mac 菜单栏里，一眼看 5 个 AI 工具进度和剩余额度，顺手生成下面这两张主页 Token 卡片。
 - 💡 **关注方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先的隐私工具。
@@ -18,7 +22,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=dark&perline=7" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=light&perline=7" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=light&perline=7" />
+    <img alt="常用技术栈" src="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=light&perline=7" />
   </picture>
 </p>
 
@@ -28,12 +32,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="tokenfield/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="tokenfield/stats.svg" />
-    <img alt="Tokenfield AI Token Stats" src="tokenfield/stats.svg" width="49%" />
+    <img alt="Tokenfield AI Token 总量" src="tokenfield/stats.svg" width="49%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="tokenfield/daily-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="tokenfield/daily.svg" />
-    <img alt="Tokenfield Daily Token Usage" src="tokenfield/daily.svg" width="49%" />
+    <img alt="Tokenfield 每日 Token 消耗" src="tokenfield/daily.svg" width="49%" />
   </picture>
 </p>
 
@@ -52,16 +56,20 @@
       <p>
         👉 <a href="https://lysandrazyq.github.io/tokenfield/"><b>项目官网</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield"><b>GitHub 源码</b></a> ·
-        <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>下载最新 DMG</b></a>
+        <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>下载最新安装包</b></a>
       </p>
     </td>
   </tr>
 </table>
 
-## 📊 代码与习惯统计
+## 📊 代码与活跃概览
 
 <p align="center">
-  <img alt="GitHub Metrics" src="metrics/github-metrics.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="metrics/github-metrics-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="metrics/github-metrics-zh.svg" />
+    <img alt="GitHub 代码与活跃概览" src="metrics/github-metrics-zh.svg" width="100%" />
+  </picture>
 </p>
 
 ## 🏙️ 3D 贡献城市
