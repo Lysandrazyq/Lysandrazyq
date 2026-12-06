@@ -42,21 +42,6 @@
   </picture>
 </p>
 
-## 📊 GitHub 数据
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lysandrazyq&theme=tokyonight" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lysandrazyq&theme=tokyonight" alt="Repos per language" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lysandrazyq&theme=tokyonight" alt="Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lysandrazyq&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
 ## 🐍 贡献贪吃蛇
 
 <picture>
