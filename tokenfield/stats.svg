@@ -9,33 +9,25 @@
 
     <rect x="24" y="64" width="452" height="68" rx="10" fill="#F6F8FA"/>
     <text x="40" y="85" fill="#6B7280" font-size="11" font-weight="500">累计总 Token</text>
-    <text x="40" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">304,898,103</text>
+    <text x="40" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">305,065,065</text>
 
     <line x1="202" y1="76" x2="202" y2="120" stroke="#E5E7EB" stroke-width="1"/>
     <text x="218" y="85" fill="#6B7280" font-size="11" font-weight="500">今日 Token</text>
-    <text x="218" y="114" fill="#2468BA" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">8,452,354</text>
+    <text x="218" y="114" fill="#2468BA" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">8,619,316</text>
 
     <line x1="348" y1="76" x2="348" y2="120" stroke="#E5E7EB" stroke-width="1"/>
     <text x="364" y="85" fill="#6B7280" font-size="11" font-weight="500">等价 API 价值</text>
     <text x="364" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">¥472.10</text>
 
-    <text x="24" y="153" fill="#6B7280" font-size="11" font-weight="600">分来源小计（5 工具）</text>
-  <circle cx="28" cy="168" r="4" fill="#D97757"/>
-  <text x="40" y="172" fill="#111827" font-size="12" font-weight="500">Claude Code</text>
-  <rect x="148" y="164" width="176" height="7" rx="3.5" fill="#EBEDF0"/>  <text x="438" y="172" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">0</text>
-  <text x="476" y="172" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">0%</text>  <circle cx="28" cy="192" r="4" fill="#10A37F"/>
-  <text x="40" y="196" fill="#111827" font-size="12" font-weight="500">Codex</text>
-  <rect x="148" y="188" width="176" height="7" rx="3.5" fill="#EBEDF0"/>  <rect x="148" y="188" width="176.0" height="7" rx="3.5" fill="#10A37F"/>  <text x="438" y="196" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">302,334,330</text>
-  <text x="476" y="196" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">99%</text>  <circle cx="28" cy="216" r="4" fill="#2468BA"/>
-  <text x="40" y="220" fill="#111827" font-size="12" font-weight="500">Gemini CLI</text>
-  <rect x="148" y="212" width="176" height="7" rx="3.5" fill="#EBEDF0"/>  <text x="438" y="220" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">0</text>
-  <text x="476" y="220" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">0%</text>  <circle cx="28" cy="240" r="4" fill="#6E56CF"/>
-  <text x="40" y="244" fill="#111827" font-size="12" font-weight="500">Cursor</text>
-  <rect x="148" y="236" width="176" height="7" rx="3.5" fill="#EBEDF0"/>  <text x="438" y="244" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">0</text>
-  <text x="476" y="244" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">0%</text>  <circle cx="28" cy="264" r="4" fill="#087F6B"/>
-  <text x="40" y="268" fill="#111827" font-size="12" font-weight="500">Antigravity</text>
-  <rect x="148" y="260" width="176" height="7" rx="3.5" fill="#EBEDF0"/>  <rect x="148" y="260" width="4.0" height="7" rx="3.5" fill="#087F6B"/>  <text x="438" y="268" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">2,563,773</text>
-  <text x="476" y="268" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">1%</text>
+    <text x="24" y="153" fill="#6B7280" font-size="11" font-weight="600">分来源小计（2 工具）</text>
+    <text x="476" y="153" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">连续活跃 6 天</text>
+  <circle cx="28" cy="188" r="4" fill="#10A37F"/>
+  <text x="40" y="192" fill="#111827" font-size="12" font-weight="500">Codex</text>
+  <rect x="148" y="183" width="176" height="8" rx="4.0" fill="#EBEDF0"/>  <rect x="148" y="183" width="176.0" height="8" rx="4.0" fill="#10A37F"/>  <text x="438" y="192" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">302,334,330</text>
+  <text x="476" y="192" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">99%</text>  <circle cx="28" cy="226" r="4" fill="#087F6B"/>
+  <text x="40" y="230" fill="#111827" font-size="12" font-weight="500">Antigravity</text>
+  <rect x="148" y="221" width="176" height="8" rx="4.0" fill="#EBEDF0"/>  <rect x="148" y="221" width="4.0" height="8" rx="4.0" fill="#087F6B"/>  <text x="438" y="230" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">2,730,735</text>
+  <text x="476" y="230" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">1%</text>
     <text x="24" y="296" fill="#6B7280" font-size="10">本地聚合统计 · 按本地时区划分日界 · 不含对话内容</text>
   </g>
 </svg>
