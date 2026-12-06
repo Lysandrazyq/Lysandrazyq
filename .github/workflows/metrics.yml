@@ -12,7 +12,7 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate Light Metrics SVG
+      - name: Generate GitHub Metrics SVG
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/github-metrics.svg
@@ -36,31 +36,4 @@ jobs:
           plugin_habits_charts: yes
           plugin_habits_trim: yes
           committer_branch: main
-          committer_message: "chore: update light metrics svg"
-
-      - name: Generate Dark Metrics SVG
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/github-metrics-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: ${{ github.repository_owner }}
-          template: classic
-          base: header, activity, community, repositories
-          base_indepth: no
-          config_timezone: Asia/Shanghai
-          config_twemoji: yes
-          config_display: columns
-          config_padding: 0, 8% + 12px
-          config_presets: dark
-          plugin_languages: yes
-          plugin_languages_limit: 6
-          plugin_languages_sections: most-used
-          plugin_languages_colors: github
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_habits_trim: yes
-          committer_branch: main
-          committer_message: "chore: update dark metrics svg"
+          committer_message: "chore: update github metrics svg"

@@ -70,6 +70,12 @@
   </tr>
 </table>
 
+## 📊 代码与习惯统计
+
+<p align="center">
+  <img alt="GitHub Metrics" src="metrics/github-metrics.svg" width="100%" />
+</p>
+
 ## 🏙️ 3D 贡献城市
 
 <p align="center">
