@@ -1,18 +1,5 @@
 <h1 align="center">Hi, I'm 南心Lysandra 👋</h1>
 
-<p align="center">
-  <a href="https://github.com/Lysandrazyq">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&width=480&lines=Hi%2C+I'm+%E5%8D%97%E5%BF%83Lysandra;Indie+macOS+%26+AI+Tools+Maker;Building+Tokenfield+with+Swift+%26+SwiftUI" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://lysandrazyq.github.io/tokenfield/"><img src="https://img.shields.io/badge/Tokenfield-%E5%AE%98%E7%BD%91-2468BA?style=flat-square" alt="Tokenfield Website" /></a>
-  <a href="https://github.com/Lysandrazyq/tokenfield"><img src="https://img.shields.io/github/stars/Lysandrazyq/tokenfield?style=flat-square&label=Tokenfield&color=2468BA" alt="Tokenfield Stars" /></a>
-  <a href="https://x.com/Lysandra_zyq"><img src="https://img.shields.io/badge/X-@Lysandra__zyq-111827?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Lysandrazyq&color=2468BA&style=flat-square&label=Views" alt="Profile Views" />
-</p>
-
 ## 👋 关于我
 
 喜欢折腾各种 AI 编程工具
