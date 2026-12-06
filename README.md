@@ -15,11 +15,11 @@
 
 ## 👋 关于我
 
-平时喜欢折腾 macOS 和各种 AI 编程工具，遇到日常里觉得不顺手的小地方，就会用 Swift / SwiftUI 自己写个轻量、纯本地的小工具来解决。
+喜欢折腾各种 AI 编程工具
 
 - 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Lysandrazyq/tokenfield) —— 缩在 Mac 菜单栏里，一眼看 5 个 AI 工具进度和剩余额度，顺手生成下面这两张主页 Token 卡片。
-- 💡 **偏好方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先、不折腾隐私的小软件。
-- 💬 **欢迎交流**：有问题或点子可以直接在项目里提 Issue，也可以在 [X (@Lysandra_zyq)](https://x.com/Lysandra_zyq) 找到我。
+- 💡 **偏好方向**：Apple 生态原生应用 · AI 效率工作流。
+- 💬 **欢迎交流**：有问题或点子可以直接在项目里提 Issue。
 
 ## ⚡ AI Token 消耗（Tokenfield 本地生成）
 
@@ -36,34 +36,13 @@
   </picture>
 </p>
 
-## 🚀 正在维护
+## 🚀 正在开发
 
 ### [Tokenfield（额度终端）](https://github.com/Lysandrazyq/tokenfield)
 
 > 给 Mac 用户做的开源 AI 工具小助手：顶部菜单栏看 Claude Code / Codex / Gemini CLI / Cursor / Antigravity 实时进度与 5h / 7d 剩余额度，顺手汇总多币种订阅账单，还能纯本地生成深浅色 SVG 卡片推到 GitHub 主页。只读本地、不碰对话内容。
 >
 > 项目主页：https://lysandrazyq.github.io/tokenfield/ · 下载安装包：[GitHub Releases](https://github.com/Lysandrazyq/tokenfield/releases/latest)
-
-## 🧰 常用技术
-
-<p>
-  <img src="https://skillicons.dev/icons?i=swift,python,typescript,javascript,html,css,git,github,vscode,apple" alt="tech stack" />
-</p>
-
-## 📊 GitHub 数据
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lysandrazyq&theme=tokyonight" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lysandrazyq&theme=tokyonight" alt="Repos per language" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lysandrazyq&theme=tokyonight" alt="Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lysandrazyq&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 ## 🐍 贡献贪吃蛇
 
