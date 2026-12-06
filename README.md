@@ -31,10 +31,12 @@
 >
 > 项目主页：https://lysandrazyq.github.io/tokenfield/ · 下载安装包：[GitHub Releases](https://github.com/Lysandrazyq/tokenfield/releases/latest)
 
-## 🐍 贡献贪吃蛇
+## 🏙️ 3D 贡献城市
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lysandrazyq/Lysandrazyq/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lysandrazyq/Lysandrazyq/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Lysandrazyq/Lysandrazyq/output/github-contribution-grid-snake.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
+    <img alt="3D 贡献城市" src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+  </picture>
+</p>
