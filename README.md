@@ -1,18 +1,4 @@
 <h1 align="center">Hi, I'm 南心Lysandra 👋</h1>
-<p align="center">
-  <a href="https://github.com/Lysandrazyq">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&width=460&lines=Indie+developer;Building+Tokenfield+for+macOS;Swift+%C2%B7+macOS+apps" alt="Typing SVG" />
-  </a>
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Lysandrazyq&color=0e75b6&style=flat&label=Profile+views" alt="profile views" />
-</p>
-🚀 我的项目
-Tokenfield
-macOS 上的 AI 工具额度终端 —— 同屏追踪 Claude Code / Codex / Gemini CLI / Cursor 等工具的任务进度与 5h / 7d 双窗口额度，带近 12 周消耗热力图、API 月预算与异常消耗提醒。
->
-官网：https://token.11223386.xyz
-<h1 align="center">Hi, I'm 南心Lysandra 👋</h1>
 
 <p align="center">
   <a href="https://github.com/Lysandrazyq">
