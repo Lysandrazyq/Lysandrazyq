@@ -9,7 +9,7 @@
 </p>
 🚀 我的项目
 Tokenfield
-macOS 上的 AI 工具额度终端 —— 同屏追踪 Claude Code / Codex / Gemini CLI / Cursor 等工具的任务进度与 5h / 7d 双窗口额度，带近 12 周消耗热力图、API 月预算与异常消耗提醒。本地只读，不存储对话正文。
+macOS 上的 AI 工具额度终端 —— 同屏追踪 Claude Code / Codex / Gemini CLI / Cursor 等工具的任务进度与 5h / 7d 双窗口额度，带近 12 周消耗热力图、API 月预算与异常消耗提醒。
 >
 官网：https://token.11223386.xyz
 🧰 技术栈
