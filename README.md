@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=light&perline=7" />
-    <img alt="常用技术栈" src="https://skillicons.dev/icons?i=swift,apple,python,typescript,git,github,vscode&theme=light&perline=7" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=dark&perline=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=light&perline=6" />
+    <img alt="常用技术栈" src="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=light&perline=6" />
   </picture>
 </p>
 
