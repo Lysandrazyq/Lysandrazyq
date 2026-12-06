@@ -6,14 +6,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://lysandrazyq.github.io/tokenfield/"><img src="https://img.shields.io/badge/Tokenfield-%E5%AE%98%E7%BD%91-2468BA?style=flat-square" alt="Tokenfield Website" /></a>
-  <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><img src="https://img.shields.io/github/v/release/Lysandrazyq/tokenfield?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88&color=2468BA" alt="Latest Release" /></a>
-  <a href="https://github.com/Lysandrazyq/tokenfield"><img src="https://img.shields.io/github/stars/Lysandrazyq/tokenfield?style=flat-square&label=Stars&color=2468BA" alt="Stars" /></a>
-  <a href="https://x.com/Lysandra_zyq"><img src="https://img.shields.io/badge/X-@Lysandra__zyq-1E293B?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Lysandrazyq&color=2468BA&style=flat-square&label=Views" alt="Profile Views" />
-</p>
-
 ## 👋 关于我
 
 喜欢折腾 Apple 生态和各种 AI 编程工具，自己造轮子解决问题。
