@@ -24,6 +24,24 @@
   <img src="https://skillicons.dev/icons?i=swift,python,typescript,javascript,html,css,git,github,vscode,apple" alt="tech stack" />
 </p>
 
+## ⚡ AI Token 消耗（Tokenfield 本地生成）
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="tokenfield/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="tokenfield/stats.svg" />
+    <img alt="Tokenfield AI Token Stats" src="tokenfield/stats.svg" width="500" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="tokenfield/daily-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="tokenfield/daily.svg" />
+    <img alt="Tokenfield 60-Day Daily Token Usage" src="tokenfield/daily.svg" width="500" />
+  </picture>
+</p>
+
 ## 📊 GitHub 数据
 
 <p align="center">
