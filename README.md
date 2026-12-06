@@ -49,9 +49,3 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lysandrazyq/Lysandrazyq/output/github-contribution-grid-snake.svg" />
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Lysandrazyq/Lysandrazyq/output/github-contribution-grid-snake.svg" />
 </picture>
-
-## 🔗 找到我
-
-<p>
-  <a href="https://x.com/Lysandra_zyq"><img src="https://img.shields.io/badge/X-@Lysandra_zyq-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
-</p>
