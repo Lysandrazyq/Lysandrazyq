@@ -18,6 +18,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Localize Chinese 3D SVGs
+        run: python3 .github/scripts/localize_3d_contrib.py
       - name: Commit & Push
         run: |
           git config user.name github-actions
