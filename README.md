@@ -18,14 +18,6 @@
 - 💡 **关注方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先的隐私工具。
 - 💬 **欢迎交流**：有建议或想法欢迎直接提 Issue，也可以在 [X (@Lysandra_zyq)](https://x.com/Lysandra_zyq) 找到我。
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=dark&perline=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=light&perline=6" />
-    <img alt="常用技术栈" src="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=light&perline=6" />
-  </picture>
-</p>
-
 ## ⚡ AI Token 消耗
 
 <p align="center">
@@ -57,6 +49,15 @@
         👉 <a href="https://lysandrazyq.github.io/tokenfield/"><b>项目官网</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield"><b>GitHub 源码</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>下载最新安装包</b></a>
+      </p>
+      <p>
+        <a href="https://www.producthunt.com/products/tokenfield?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tokenfield" target="_blank" rel="noopener noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345909&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345909&amp;theme=neutral" />
+            <img alt="Tokenfield - Track AI coding agents, 5h/7d quotas &amp; GitHub cards on Mac | Product Hunt" width="220" height="48" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345909&amp;theme=neutral" />
+          </picture>
+        </a>
       </p>
     </td>
   </tr>

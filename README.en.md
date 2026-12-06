@@ -18,14 +18,6 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
 - 💡 **Focus**: Native Apple platforms · SwiftUI craft · Privacy-first local utilities.
 - 💬 **Say hi**: Open an issue on any project, or reach me on [X (@Lysandra_zyq)](https://x.com/Lysandra_zyq).
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=dark&perline=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=light&perline=6" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=apple,python,typescript,git,github,vscode&theme=light&perline=6" />
-  </picture>
-</p>
-
 ## ⚡ AI Token Usage
 
 <p align="center">
@@ -57,6 +49,15 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
         👉 <a href="https://lysandrazyq.github.io/tokenfield/?lang=en"><b>Website</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield/blob/main/README.en.md"><b>Source on GitHub</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>Download DMG</b></a>
+      </p>
+      <p>
+        <a href="https://www.producthunt.com/products/tokenfield?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tokenfield" target="_blank" rel="noopener noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345909&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345909&amp;theme=neutral" />
+            <img alt="Tokenfield - Track AI coding agents, 5h/7d quotas &amp; GitHub cards on Mac | Product Hunt" width="220" height="48" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345909&amp;theme=neutral" />
+          </picture>
+        </a>
       </p>
     </td>
   </tr>
