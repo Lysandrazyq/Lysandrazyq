@@ -50,6 +50,7 @@
         <a href="https://github.com/Lysandrazyq/tokenfield"><b>GitHub 源码</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>下载最新安装包</b></a>
       </p>
+      <p><code>brew install --cask lysandrazyq/tap/tokenfield</code></p>
       <p>
         <a href="https://www.producthunt.com/products/tokenfield?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tokenfield" target="_blank" rel="noopener noreferrer">
           <picture>

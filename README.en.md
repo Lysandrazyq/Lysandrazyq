@@ -50,6 +50,7 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
         <a href="https://github.com/Lysandrazyq/tokenfield/blob/main/README.en.md"><b>Source on GitHub</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>Download DMG</b></a>
       </p>
+      <p><code>brew install --cask lysandrazyq/tap/tokenfield</code></p>
       <p>
         <a href="https://www.producthunt.com/products/tokenfield?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tokenfield" target="_blank" rel="noopener noreferrer">
           <picture>
