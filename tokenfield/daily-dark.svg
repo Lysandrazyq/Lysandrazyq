@@ -14,33 +14,33 @@
 
     <line x1="202" y1="76" x2="202" y2="120" stroke="#262B36" stroke-width="1"/>
     <text x="218" y="83" fill="#94A3B8" font-size="11" font-weight="500">近 7 日均值</text>
-    <text x="218" y="106" fill="#5B9BF0" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">100,322,447</text>
+    <text x="218" y="106" fill="#5B9BF0" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">95,929,407</text>
     <text x="218" y="122" fill="#94A3B8" font-size="10">tokens / 天</text>
 
     <line x1="358" y1="76" x2="358" y2="120" stroke="#262B36" stroke-width="1"/>
     <text x="374" y="83" fill="#94A3B8" font-size="11" font-weight="500">活跃天数</text>
-    <text x="374" y="106" fill="#F3F4F6" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">14 / 14</text>
+    <text x="374" y="106" fill="#F3F4F6" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">13 / 14</text>
     <text x="374" y="122" fill="#94A3B8" font-size="10">最近 14 天</text>
 
     <line x1="24" y1="257" x2="476" y2="257" stroke="#262B36" stroke-width="1"/>
-      <rect data-day="2026-11-26" x="113.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-11-26: 50,679,235 tokens</title></rect>
-      <rect data-day="2026-11-27" x="113.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-11-27: 71,498,548 tokens</title></rect>
-      <rect data-day="2026-11-28" x="153.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-11-28: 36,241,811 tokens</title></rect>
-      <rect data-day="2026-11-29" x="153.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-11-29: 25,780,667 tokens</title></rect>
-      <rect data-day="2026-11-30" x="193.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-11-30: 13,462,725 tokens</title></rect>
-      <rect data-day="2026-12-01" x="193.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-01: 129,664,313 tokens</title></rect>
-      <rect data-day="2026-12-02" x="233.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-12-02: 49,922,629 tokens</title></rect>
-      <rect data-day="2026-12-03" x="233.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-03: 124,792,381 tokens</title></rect>
-      <rect data-day="2026-12-04" x="273.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-04: 91,922,627 tokens</title></rect>
-      <rect data-day="2026-12-05" x="273.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-05: 82,496,113 tokens</title></rect>
-      <rect data-day="2026-12-06" x="313.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#5B9BF0"><title>2026-12-06: 175,384,038 tokens</title></rect>
-      <rect data-day="2026-12-07" x="313.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-07: 126,500,200 tokens</title></rect>
-      <rect data-day="2026-12-08" x="353.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-08: 100,832,811 tokens</title></rect>
-      <rect data-day="2026-12-09" x="353.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-12-09: 328,958 tokens</title></rect>
+      <rect data-day="2026-11-27" x="113.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-11-27: 71,498,548 tokens</title></rect>
+      <rect data-day="2026-11-28" x="113.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-11-28: 36,241,811 tokens</title></rect>
+      <rect data-day="2026-11-29" x="153.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-11-29: 25,780,667 tokens</title></rect>
+      <rect data-day="2026-11-30" x="153.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#1C3659"><title>2026-11-30: 13,462,725 tokens</title></rect>
+      <rect data-day="2026-12-01" x="193.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-01: 129,664,313 tokens</title></rect>
+      <rect data-day="2026-12-02" x="193.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#24528A"><title>2026-12-02: 49,922,629 tokens</title></rect>
+      <rect data-day="2026-12-03" x="233.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-03: 124,792,381 tokens</title></rect>
+      <rect data-day="2026-12-04" x="233.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-04: 91,922,627 tokens</title></rect>
+      <rect data-day="2026-12-05" x="273.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-05: 82,496,113 tokens</title></rect>
+      <rect data-day="2026-12-06" x="273.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#5B9BF0"><title>2026-12-06: 175,384,038 tokens</title></rect>
+      <rect data-day="2026-12-07" x="313.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-07: 126,500,200 tokens</title></rect>
+      <rect data-day="2026-12-08" x="313.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-08: 100,832,811 tokens</title></rect>
+      <rect data-day="2026-12-09" x="353.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#3875C4"><title>2026-12-09: 94,370,063 tokens</title></rect>
+      <rect data-day="2026-12-10" x="353.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#1E2430"><title>2026-12-10: 0 tokens</title></rect>
 
-    <text x="24" y="274" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-11-26</text>
-    <text x="250" y="274" text-anchor="middle" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-12-03</text>
-    <text x="476" y="274" text-anchor="end" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-12-09</text>
+    <text x="24" y="274" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-11-27</text>
+    <text x="250" y="274" text-anchor="middle" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-12-04</text>
+    <text x="476" y="274" text-anchor="end" fill="#94A3B8" font-size="10" style="font-variant-numeric: tabular-nums;">2026-12-10</text>
     <text x="24" y="296" fill="#94A3B8" font-size="10">本地聚合统计（含缓存）· 本地时区日界 · 不含对话内容</text>
   </g>
 </svg>
