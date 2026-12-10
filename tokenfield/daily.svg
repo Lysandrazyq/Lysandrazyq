@@ -14,12 +14,12 @@
 
     <line x1="202" y1="76" x2="202" y2="120" stroke="#E5E7EB" stroke-width="1"/>
     <text x="218" y="83" fill="#6B7280" font-size="11" font-weight="500">近 7 日均值</text>
-    <text x="218" y="106" fill="#2468BA" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">95,929,407</text>
+    <text x="218" y="106" fill="#2468BA" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">114,169,640</text>
     <text x="218" y="122" fill="#6B7280" font-size="10">tokens / 天</text>
 
     <line x1="358" y1="76" x2="358" y2="120" stroke="#E5E7EB" stroke-width="1"/>
     <text x="374" y="83" fill="#6B7280" font-size="11" font-weight="500">活跃天数</text>
-    <text x="374" y="106" fill="#111827" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">13 / 14</text>
+    <text x="374" y="106" fill="#111827" font-size="16" font-weight="700" style="font-variant-numeric: tabular-nums;">14 / 14</text>
     <text x="374" y="122" fill="#6B7280" font-size="10">最近 14 天</text>
 
     <line x1="24" y1="257" x2="476" y2="257" stroke="#E5E7EB" stroke-width="1"/>
@@ -36,7 +36,7 @@
       <rect data-day="2026-12-07" x="313.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#4E8EE0"><title>2026-12-07: 126,500,200 tokens</title></rect>
       <rect data-day="2026-12-08" x="313.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#4E8EE0"><title>2026-12-08: 100,832,811 tokens</title></rect>
       <rect data-day="2026-12-09" x="353.00" y="163.00" width="34.00" height="34.00" rx="5.0" fill="#4E8EE0"><title>2026-12-09: 94,370,063 tokens</title></rect>
-      <rect data-day="2026-12-10" x="353.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#EBEDF0"><title>2026-12-10: 0 tokens</title></rect>
+      <rect data-day="2026-12-10" x="353.00" y="203.00" width="34.00" height="34.00" rx="5.0" fill="#4E8EE0"><title>2026-12-10: 127,681,626 tokens</title></rect>
 
     <text x="24" y="274" fill="#6B7280" font-size="10" style="font-variant-numeric: tabular-nums;">2026-11-27</text>
     <text x="250" y="274" text-anchor="middle" fill="#6B7280" font-size="10" style="font-variant-numeric: tabular-nums;">2026-12-04</text>

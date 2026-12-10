@@ -9,25 +9,25 @@
 
     <rect x="24" y="64" width="452" height="68" rx="10" fill="#F6F8FA"/>
     <text x="40" y="85" fill="#6B7280" font-size="11" font-weight="500">累计总 Token</text>
-    <text x="40" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">1,414,800,193</text>
+    <text x="40" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">1,542,481,819</text>
 
     <line x1="202" y1="76" x2="202" y2="120" stroke="#E5E7EB" stroke-width="1"/>
     <text x="218" y="85" fill="#6B7280" font-size="11" font-weight="500">今日 Token</text>
-    <text x="218" y="114" fill="#2468BA" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">0</text>
+    <text x="218" y="114" fill="#2468BA" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">127,681,626</text>
 
     <line x1="348" y1="76" x2="348" y2="120" stroke="#E5E7EB" stroke-width="1"/>
     <text x="364" y="85" fill="#6B7280" font-size="11" font-weight="500">等价 API 价值</text>
-    <text x="364" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">¥1,508.36</text>
+    <text x="364" y="114" fill="#111827" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">¥1,641.71</text>
 
     <text x="24" y="153" fill="#6B7280" font-size="11" font-weight="600">分来源小计（2 工具）</text>
-    <text x="476" y="153" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">连续活跃 15 天</text>
+    <text x="476" y="153" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">连续活跃 16 天</text>
   <circle cx="28" cy="188" r="4" fill="#10A37F"/>
   <text x="40" y="192" fill="#111827" font-size="12" font-weight="500">Codex</text>
-  <rect x="148" y="183" width="176" height="8" rx="4.0" fill="#EBEDF0"/>  <rect x="148" y="183" width="101.2" height="8" rx="4.0" fill="#10A37F"/>  <text x="438" y="192" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">516,670,184</text>
-  <text x="476" y="192" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">37%</text>  <circle cx="28" cy="226" r="4" fill="#087F6B"/>
+  <rect x="148" y="183" width="176" height="8" rx="4.0" fill="#EBEDF0"/>  <rect x="148" y="183" width="126.3" height="8" rx="4.0" fill="#10A37F"/>  <text x="438" y="192" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">644,351,810</text>
+  <text x="476" y="192" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">42%</text>  <circle cx="28" cy="226" r="4" fill="#087F6B"/>
   <text x="40" y="230" fill="#111827" font-size="12" font-weight="500">Antigravity</text>
   <rect x="148" y="221" width="176" height="8" rx="4.0" fill="#EBEDF0"/>  <rect x="148" y="221" width="176.0" height="8" rx="4.0" fill="#087F6B"/>  <text x="438" y="230" text-anchor="end" fill="#111827" font-size="12" font-weight="600" style="font-variant-numeric: tabular-nums;">898,130,009</text>
-  <text x="476" y="230" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">63%</text>
+  <text x="476" y="230" text-anchor="end" fill="#6B7280" font-size="11" style="font-variant-numeric: tabular-nums;">58%</text>
     <text x="24" y="296" fill="#6B7280" font-size="10">公开官方 API 价目估算（含缓存）· 近 14 天 · 仅供参考</text>
   </g>
 </svg>
